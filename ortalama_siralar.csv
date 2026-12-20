@@ -1,0 +1,9 @@
+,Accuracy,Accuracy,AUC,AUC,F1,F1
+,orijinal dahil,orijinal hariç,orijinal dahil,orijinal hariç,orijinal dahil,orijinal hariç
+Model,,,,,,
+Logistic Regression,3.58,3.33,3.42,2.83,3.58,3.33
+Random Forest,3.58,3.33,3.92,3.33,3.5,3.25
+SVM (RBF),4.08,3.58,4.25,3.58,4.42,3.75
+XGBoost,3.0,2.75,3.75,3.17,2.67,2.5
+scDNM (orijinal),4.67,,3.42,,4.58,
+scDNM-v4 (sinaptik DNM),2.08,2.0,2.25,2.08,2.25,2.17

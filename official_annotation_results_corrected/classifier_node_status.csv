@@ -1,0 +1,55 @@
+"classifier","node","model_null","lambda_min","classes","candidate_genes"
+"fold1","root",FALSE,20,"B cells|Dendritic cells|Monocytes|NK cells|T cells|Unknown",5669
+"fold1","CD34+",TRUE,NA,NA,NA
+"fold1","NK cells",TRUE,NA,NA,NA
+"fold1","Monocytes",TRUE,NA,NA,NA
+"fold1","B cells",TRUE,NA,NA,NA
+"fold1","T cells",FALSE,0.05,"CD4 T cells|CD8 T cells|Unknown",3501
+"fold1","Dendritic cells",TRUE,NA,NA,NA
+"fold1","CD4 T cells",TRUE,NA,NA,NA
+"fold1","CD8 T cells",TRUE,NA,NA,NA
+"fold2","root",FALSE,0.2,"B cells|Dendritic cells|Monocytes|NK cells|T cells|Unknown",5828
+"fold2","CD34+",TRUE,NA,NA,NA
+"fold2","NK cells",TRUE,NA,NA,NA
+"fold2","Monocytes",TRUE,NA,NA,NA
+"fold2","B cells",TRUE,NA,NA,NA
+"fold2","T cells",FALSE,0.05,"CD4 T cells|CD8 T cells|Unknown",3342
+"fold2","Dendritic cells",TRUE,NA,NA,NA
+"fold2","CD4 T cells",TRUE,NA,NA,NA
+"fold2","CD8 T cells",TRUE,NA,NA,NA
+"fold3","root",FALSE,0.4,"B cells|Dendritic cells|Monocytes|NK cells|T cells|Unknown",7082
+"fold3","CD34+",TRUE,NA,NA,NA
+"fold3","NK cells",TRUE,NA,NA,NA
+"fold3","Monocytes",TRUE,NA,NA,NA
+"fold3","B cells",TRUE,NA,NA,NA
+"fold3","T cells",FALSE,0.05,"CD4 T cells|CD8 T cells|Unknown",3360
+"fold3","Dendritic cells",TRUE,NA,NA,NA
+"fold3","CD4 T cells",TRUE,NA,NA,NA
+"fold3","CD8 T cells",TRUE,NA,NA,NA
+"fold4","root",FALSE,80,"B cells|Dendritic cells|Monocytes|NK cells|T cells|Unknown",6088
+"fold4","CD34+",TRUE,NA,NA,NA
+"fold4","NK cells",TRUE,NA,NA,NA
+"fold4","Monocytes",TRUE,NA,NA,NA
+"fold4","B cells",TRUE,NA,NA,NA
+"fold4","T cells",FALSE,0.05,"CD4 T cells|CD8 T cells|Unknown",3438
+"fold4","Dendritic cells",TRUE,NA,NA,NA
+"fold4","CD4 T cells",TRUE,NA,NA,NA
+"fold4","CD8 T cells",TRUE,NA,NA,NA
+"fold5","root",FALSE,60,"B cells|Dendritic cells|Monocytes|NK cells|T cells|Unknown",5768
+"fold5","CD34+",TRUE,NA,NA,NA
+"fold5","NK cells",TRUE,NA,NA,NA
+"fold5","Monocytes",TRUE,NA,NA,NA
+"fold5","B cells",TRUE,NA,NA,NA
+"fold5","T cells",FALSE,0.05,"CD4 T cells|CD8 T cells|Unknown",3385
+"fold5","Dendritic cells",TRUE,NA,NA,NA
+"fold5","CD4 T cells",TRUE,NA,NA,NA
+"fold5","CD8 T cells",TRUE,NA,NA,NA
+"pretrained_hsPBMC","root",FALSE,0.01,"B cells|CD34+|Dendritic cells|Monocytes|NK cells|T cells|Unknown",5209
+"pretrained_hsPBMC","CD34+",TRUE,NA,NA,NA
+"pretrained_hsPBMC","NK cells",TRUE,NA,NA,NA
+"pretrained_hsPBMC","Monocytes",TRUE,NA,NA,NA
+"pretrained_hsPBMC","B cells",TRUE,NA,NA,NA
+"pretrained_hsPBMC","T cells",FALSE,2,"CD4 T cells|CD8 T cells|Unknown",1644
+"pretrained_hsPBMC","Dendritic cells",TRUE,NA,NA,NA
+"pretrained_hsPBMC","CD4 T cells",TRUE,NA,NA,NA
+"pretrained_hsPBMC","CD8 T cells",TRUE,NA,NA,NA

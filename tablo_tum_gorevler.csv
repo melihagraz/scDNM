@@ -1,0 +1,7 @@
+Görev,Kat,Önceki sonuç,scDNM (orijinal),scDNM-v4 (sinaptik DNM),XGBoost,Random Forest,Logistic Regression,SVM (RBF),Neural Network (MLP),v4 sırası (orijinal hariç),v4 − orijinal (puan),En iyi,Önceki sonucun kaynağı
+Paul15 7MEP–10GMP,15,95.63,96.67 ± 2.20,98.23 ± 1.43,96.15 ± 2.28,95.21 ± 3.31,97.19 ± 1.89,96.25 ± 1.54,92.81 ± 4.33,1,+1.56 (p=0.008),scDNM-v4 (sinaptik DNM),"makale taslağı, uyarlanabilir scDNM"
+Paul15 14Mo–13Baso,5,75.41,84.25 ± 3.06,87.67 ± 3.72,94.50 ± 1.12,94.36 ± 2.43,82.76 ± 2.07,84.10 ± 2.00,76.67 ± 1.40,3,+3.42 (p=0.062),XGBoost,"veri seti raporu, 5-kat CV"
+Paul15 3Ery–16Neu,5,99.68,99.76 ± 0.55,99.76 ± 0.55,99.76 ± 0.55,100.00 ± 0.00,99.76 ± 0.55,99.76 ± 0.55,96.83 ± 1.64,2,+0.00,Random Forest,"veri seti raporu, 5-kat CV"
+PBMC3k CD4 T–CD8 T,5,94.7,93.15 ± 1.51,95.07 ± 1.92,94.38 ± 1.58,94.38 ± 1.92,94.79 ± 2.45,95.07 ± 1.92,92.19 ± 2.90,1,+1.92 (p=0.062),scDNM-v4 (sinaptik DNM),"veri seti raporu, 5-kat CV"
+PBMC3k CD4 T–CD14+ Mono,5,99.92,99.69 ± 0.38,99.82 ± 0.28,99.75 ± 0.26,99.69 ± 0.38,99.75 ± 0.26,99.69 ± 0.38,99.32 ± 0.51,1,+0.12 (p=0.500),scDNM-v4 (sinaptik DNM),"veri seti raporu, 5-kat CV"
+Nestorowa HSPC–Prog,10,84.51,89.29 ± 1.23,91.37 ± 1.24,92.63 ± 0.86,90.93 ± 0.99,89.88 ± 1.38,89.47 ± 1.38,–,2,+2.08 (p=0.002),XGBoost,Nestorowa deney raporu
